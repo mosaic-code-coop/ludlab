@@ -1,11 +1,13 @@
 :root {
-  --color-text: #1d2a2c;
-  --color-muted: #4a5a5c;
-  --color-accent: #0f5c5c;
-  --color-accent-hover: #0a4545;
+  --color-text: #2b0a2c;
+  --color-muted: #79437b;
+  --color-heading: #4a0149;
+  --color-accent: #4a0149;
+  --color-accent-hover: #2d012d;
   --color-background: #ffffff;
-  --color-tint: #f2f6f5;
-  --color-border: #d6e0de;
+  --color-tint: #f6f0fd;
+  --color-border: #d7bcf3;
+  --font-heading: "Faculty Glyphic", Georgia, serif;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --max-width: 64rem;
   --narrow-width: 42rem;
@@ -39,6 +41,8 @@ body {
 h1,
 h2,
 h3 {
+  font-family: var(--font-heading);
+  color: var(--color-heading);
   line-height: 1.2;
   margin: 0 0 1rem;
 }
@@ -115,10 +119,10 @@ a:hover {
 }
 
 .wordmark {
+  font-family: var(--font-heading);
   font-size: 1.5rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  color: var(--color-text);
+  letter-spacing: -0.01em;
+  color: var(--color-heading);
   text-decoration: none;
 }
 
